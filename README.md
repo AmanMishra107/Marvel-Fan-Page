@@ -56,7 +56,7 @@ You can run it directly in the browser:
 ---
 
 ## 🌐 Live Demo
-👉 [Add GitHub Pages / Vercel / Netlify link here]
+🔗 [View Live](https://marvel-fan-page-fawn.vercel.app/)
 
 ---
 
